@@ -1,0 +1,67 @@
+# ==========================================
+# SolarSync 360 — .gitignore
+# ==========================================
+
+# --- Arduino IDE & PlatformIO ---
+*.hex
+*.elf
+*.bin
+*.eep
+*.lst
+*.sym
+*.lss
+*.map
+*.srec
+*.d
+*.o
+*.a
+build/
+.pio/
+.vscode/
+
+# --- Temporary & Backup Files ---
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+*.log
+
+# --- Microsoft Office / Word Temp & Lock Files ---
+~$*.docx
+~$*.doc
+~$*.xlsx
+~$*.pptx
+*.wbk
+
+# --- Python / Diagram & Report Generation Artifacts ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+extracted_media/
+v2_media/
+
+# --- OS-Specific Files ---
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+.directory
+.Trash-*
+
+# --- Optional: Local Credentials / Private Calibration ---
+secrets.h
+config_local.h
